@@ -1,3 +1,7 @@
 [[Intro Cutscene / Storyboard]]:
 
-[[Items]]:
+[[Items]]
+
+[[Story]]
+
+[[NPCs]]

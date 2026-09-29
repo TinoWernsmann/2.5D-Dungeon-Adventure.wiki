@@ -20,7 +20,7 @@ zu, Gegner in Akt 3.
 Verschlungen from "Gott", Dungeon, sieht "real" aus. Erstes Treffen mit wiederkehrenden NPCs. 
 2 bis 3 NPCs maximal. 
 
-Erkunden der Umgebung, Notizen, Wall Murals werden gefunden, erstes Auftreffen mit Gegnern (nur feindliche Menschen die auch verschlungen worden sind)
+Erkunden der Umgebung, Notizen, Notizen werden gefunden, erstes Auftreffen mit Gegnern (nur feindliche Menschen die auch verschlungen worden sind)
 
 Klimax: Protagonist zerstört einen Nerv, fällt darauf die Speiseröhre hinunter.
 

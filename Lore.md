@@ -1,4 +1,4 @@
-[[Intro Cutscene / Storyboard]]:
+[[Intro Cutscene / Storyboard]]
 
 [[Items]]
 

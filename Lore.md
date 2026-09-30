@@ -4,4 +4,6 @@
 
 [[Story]]
 
+[[Protagonist]]
+
 [[NPCs]]

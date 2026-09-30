@@ -4,7 +4,17 @@ Freundliche NPCs:
 
 - The Trickster: Mann etwa 25 bis 29, "charismatisch", jemand der jeden auf einer Party kennen würde. Vom Beruf Abenteurer, Barde und vlt. jemanden der ein Schwert / Bogen benutzt.
 
-- The Cultist: Jünger als der Protagonist, Geschlecht egal, unschuldig und ängstlich. immer kurz davor in Tränen auszubrechen. Jemanden den man eigentlich beschützen will.
+Fluff, Charakter Backstory: Lang genug im "Gott" das andere in betrogen haben er aber auch selber genug Leute verraten hat um genügend Proviant zu haben um seine eigene Gruppe zu versorgen.
+War einst Anführer einer ambitionierten Gruppe von Abenteurern, die während einer Quest gemeinsam verschluckt worden sind, nach und nach sind die Mitglieder gestorben bis nur noch der Trickster verblieb.
+Ist nach außen nett und freundlich dem Protagonisten eingestellt, vertraut ihm/ihr jedoch **nicht**. Wärmt sich eventuell den Protagonisten auf.
+
+---
+
+
+- The Child / The Cultist: Jünger als der Protagonist, Geschlecht egal, unschuldig und ängstlich. immer kurz davor in Tränen auszubrechen. Jemanden den man eigentlich beschützen will.
+
+Psyche: 
+
 
 ---
 

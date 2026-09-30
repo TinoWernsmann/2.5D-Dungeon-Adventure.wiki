@@ -15,8 +15,10 @@ Ist nach außen nett und freundlich dem Protagonisten eingestellt, vertraut ihm/
 
 - The Child / The Cultist: Jünger als der Protagonist, Geschlecht egal, unschuldig und ängstlich. immer kurz davor in Tränen auszubrechen. Jemanden den man eigentlich beschützen will.
 
-Psyche: 
+Fluff / Character Backstory: Abgesehen davon dass er/sie ein Waisenkind ist, ist ihr Leben bis zum "Verschlungen" eigentlich ziemlich idyllisch gewesen.
+Sie (der Kürze halber) ist also quasi eine leere Leinwand, ein ungeschlüpftes Küken, Thematisiert indirekt wie sehr das Umfeld Einfluss auf die Entwicklung einer Person hat.
 
+[[The Child Dialog]]
 
 ---
 

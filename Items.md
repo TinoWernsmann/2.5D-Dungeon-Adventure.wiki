@@ -4,3 +4,4 @@
 - Axt (Susie) 
 - Armbrust
 - Schlüssel
+- Heiltrank (Lore: Sieht ranzig aus, Überreste  von Abenteurern die auch verschlungen worden sind.)

@@ -8,6 +8,8 @@ Fluff, Charakter Backstory: Lang genug im "Gott" das andere in betrogen haben er
 War einst Anführer einer ambitionierten Gruppe von Abenteurern, die während einer Quest gemeinsam verschluckt worden sind, nach und nach sind die Mitglieder gestorben bis nur noch der Trickster verblieb.
 Ist nach außen nett und freundlich dem Protagonisten eingestellt, vertraut ihm/ihr jedoch **nicht**. Wärmt sich eventuell den Protagonisten auf.
 
+[[The Trickster Dialog]]
+
 ---
 
 

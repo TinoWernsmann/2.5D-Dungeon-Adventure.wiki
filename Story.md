@@ -7,8 +7,9 @@ Charaktere die mir einfallen (wir müssen nicht alle Adden):
 - The Trickster: Junger Mann der ein wenig länger verschlungen worden ist und unterstützend ist. Gewieft, Sarkastisch, 
 dennoch hoffnungsvoll dies zu überstehen. Stirbt in Akt 3.
 
-- The Old Man: Deutlich länger verschlungen, präferiert es jedoch hier als in der Außenwelt... Gibt in Akt 2 und Akt 3 Hinweise darüber das
-er extrem alt ist... ist ein natürlicher Tod evtl. ausweichbar?
+
+- ~~The Old Man: Deutlich länger verschlungen, präferiert es jedoch hier als in der Außenwelt... Gibt in Akt 2 und Akt 3 Hinweise darüber das
+er extrem alt ist... ist ein natürlicher Tod evtl. ausweichbar?~~
 
 - The Cultist: Jung / Teenager. Taucht erst in Akt 2 auf, ist **nach** dem Protagonisten "verschlungen" worden, verzweifelt und wendet sich einem Kult
 zu, Gegner in Akt 3. 
@@ -28,10 +29,10 @@ Klimax: Protagonist zerstört einen Nerv, fällt darauf die Speiseröhre hinunte
 
 ### Akt 2: The Gut
 
-Mehr Uncanny, eher "feucht". Säureregen und Säurepfützen. Erste Anzeichen dass dieser Ort, vlt. organisch ist...
-Wall Murals etablieren den Kult.
+~~Mehr Uncanny, eher "feucht". Säureregen und Säurepfützen. Erste Anzeichen dass dieser Ort, vlt. organisch ist...
+Wall Murals etablieren den Kult.~~
 
-Klimax: Protagonist zerstört einen weiteren Nerv, eine Wand öffnet sich in die Finale Zone.
+~~Klimax: Protagonist zerstört einen weiteren Nerv, eine Wand öffnet sich in die Finale Zone~~
 
 ---
 

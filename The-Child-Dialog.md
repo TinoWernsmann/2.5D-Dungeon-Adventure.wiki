@@ -23,13 +23,47 @@ Might you know where we are? You seem like an adventurer... So I was wondering i
 
 Break  
 
-No? You were on a quest at XXXXXX Woods? Hmm I have only read about this faraway country before... 
+No? You were on a quest at Faraway Woods? Hmm I have only read about this faraway country before... 
 So you saw THAT too...?  
 
 
 Encounter 2:
 
+Hello...! I am so glad to see you again!
+
+Break 
+
+...I quite miss my siblings, ah I was raised in an orphanage. 
+
+Break 
+
+Why do you look so glum all of a sudden?  
+I am quite fond of the place where I grew up, of my little and big siblings.  
+You actually remind me of them !  
+
+Break
+
+Let's do our best and escape this place together!
+I am not much of a fighter, so I hid mostly when I saw  
+these weird monsters and robed fanatics...   
+
+Break 
+
+... I overheard those priests murmuring...  
+Are they maybe...
+Oh excuse my rambling!
+
 
 Encounter 3 (As The Cultist), Pre-Boss:
 
-Encounter 4 (As The Cultist, Post-Battle:
+... sigh ...  
+But if it is my gods will  
+... it shall be done.  
+
+
+Encounter 4 (As The Cultist) Post-Battle:
+
+cough... 
+Big sister? is that you...?  
+Am I finally home?  
+

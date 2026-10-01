@@ -4,6 +4,8 @@
 
 [[Story]]
 
+[[Story Fluff]]
+
 [[Protagonist]]
 
 [[NPCs]]

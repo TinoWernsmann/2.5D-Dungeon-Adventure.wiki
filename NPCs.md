@@ -32,6 +32,8 @@ Antikörper des Gottes, muss nicht unbedingt ein Schleim sein.
 
 Kann auch ein Kultist sein dessen Körper zombieartig, vlt. überzogen mit einer Art Biofilm ist. (Sprite wiederverwenden um Zeit zu sparen).
 
+---
+
 Boss:
 The Cultist Friendly NPC, ist dem Kult beigetreten und hat eine führende Rolle, Unschuld und Unsicherheit sind verschwunden, wirkt extrem fanatisch.
 
